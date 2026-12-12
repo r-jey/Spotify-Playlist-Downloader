@@ -11,20 +11,22 @@ You can play the full YouTube track or the Spotify original, compare versions si
 
 **Laptop (Windows)**
 
-![Import a playlist](screenshots/laptop-1-import.jpg)
+![Import a playlist, with your playlists on the left](screenshots/laptop-1-import.jpg)
 ![Playlist: every song matched, with a verdict](screenshots/laptop-2-playlist.jpg)
 ![Pick a version while it plays](screenshots/laptop-3-pick-a-version.jpg)
-![Downloaded MP3s](screenshots/laptop-4-downloaded.jpg)
-![Light mode](screenshots/laptop-5-light-mode.jpg)
+![Synced lyrics in a side panel](screenshots/laptop-4-lyrics.jpg)
+![The queue, in light mode](screenshots/laptop-5-queue-light-mode.jpg)
+![Wrapped: your listening recap](screenshots/laptop-6-wrapped.jpg)
 
 **Phone (Android app)**
 
 <p>
-  <img src="screenshots/phone-1-import.jpg" width="19%" alt="Import a playlist">
-  <img src="screenshots/phone-2-playlist.jpg" width="19%" alt="Playlist">
-  <img src="screenshots/phone-3-pick-a-version.jpg" width="19%" alt="Pick a version">
-  <img src="screenshots/phone-4-find-a-song.jpg" width="19%" alt="Find a song in a playlist">
-  <img src="screenshots/phone-5-downloaded.jpg" width="19%" alt="Downloaded MP3s">
+  <img src="screenshots/phone-1-import.jpg" width="15.5%" alt="Import a playlist">
+  <img src="screenshots/phone-2-playlist.jpg" width="15.5%" alt="Playlist">
+  <img src="screenshots/phone-3-pick-a-version.jpg" width="15.5%" alt="Pick a version">
+  <img src="screenshots/phone-4-lyrics.jpg" width="15.5%" alt="Synced lyrics">
+  <img src="screenshots/phone-5-your-playlists.jpg" width="15.5%" alt="Your playlists">
+  <img src="screenshots/phone-6-wrapped.jpg" width="15.5%" alt="Wrapped">
 </p>
 
 ### 🛠️ Tech Stack
@@ -41,9 +43,12 @@ You can play the full YouTube track or the Spotify original, compare versions si
 * **Pick, add or remove:** change the main version, keep extra versions of the same song (e.g. a soundtrack version), or remove songs you already have so *Download all* skips them.
 * **Find a song fast:** search inside a 100+ song playlist to fix one track without scrolling.
 * **Stays in sync with Spotify:** checks your playlists for songs added on Spotify, so you download only the new ones. Songs taken off Spotify are flagged, and your MP3s are kept.
+* **A full music player:** play a whole playlist with shuffle and repeat, a queue you can add to and reorder, and synced lyrics that follow the song. On a laptop, Lyrics and the Queue open in a side panel next to the playlist.
+* **Your own playlists:** make playlists in Janix, rename them, drag songs into order, move or copy songs between playlists, and add songs that aren't on Spotify.
+* **Wrapped:** a monthly and yearly recap of what you played (top songs, artists, minutes, streaks) as an animated recap or shareable cards, counted on your own device. Combine your listening with a friend's by scanning a QR code.
+* **A look that follows the music:** the background and the player bar take the colour of the song's cover art, in light and dark mode.
 * **Ready-to-use MP3s:** one folder per playlist, with cover art, artist, album, year and lyrics inside each file.
 * **Phone access:** scan a QR code to use the laptop version from a phone on the same Wi-Fi, or install the Android app, with a now-playing notification and media controls.
-* **Light and dark mode**
 
 ### ⚙️ How It Works
 1. Paste a public Spotify playlist, album or song link.
