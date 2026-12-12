@@ -7,7 +7,7 @@ You can play the full YouTube track or the Spotify original, compare versions si
 
 > 🔒 **Source code is private, available on request.**
 
-### 🆕 What's New in 1.0.16 (December 2026)
+### 🆕 What's New in 1.0.17 (December 2026)
 * **Favorites:** tap the heart on any song to save it to Favorites, a playlist that always sits first, with the newest likes on top. The heart is in the player bar, the full player, the lyrics panel and the phone's lock screen.
 * **Add to any playlist:** on a laptop, the **+** on each song (and in the player bar) opens a list of your playlists with a search box. Tick or untick to add or remove, and it saves right away. The **+** turns into an orange tick when the song is already saved somewhere.
 * **Song menus:** right-click a song or the player bar on a laptop, or press and hold on a phone (or tap **⋯**), for Play next, Add to queue, Favorites, Add to playlist, Change version, Song details and more.
