@@ -7,6 +7,14 @@ You can play the full YouTube track or the Spotify original, compare versions si
 
 > 🔒 **Source code is private, available on request.**
 
+### 🆕 What's New in 1.0.15 (December 2026)
+* **A new look:** a soft, textured background in dark mode and a cool, clean one in light mode. While lyrics or the queue are open, the background glows in the colour of the song's cover art.
+* **Your playlists on the left:** on a laptop, switch playlists from a list beside the page instead of going back to Import. On a phone, a playlists button opens the same list.
+* **Lyrics and queue side by side:** on a laptop, synced lyrics and the queue open in a panel on the right that stays while you browse the playlist.
+* **Player bar:** a soft halo of the song's colour around the cover, and the progress bar in that colour.
+* **The Janix bar stays on screen** while you scroll, on laptop and phone.
+* **Smaller fixes:** the version search sits at the top when you change a song's version, lyrics follow light mode, and Clear empties the whole queue.
+
 ### 📷 App Preview
 
 **Laptop (Windows)**
