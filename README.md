@@ -7,23 +7,21 @@ You can play the full YouTube track or the Spotify original, compare versions si
 
 > 🔒 **Source code is private, available on request.**
 
-### 🆕 What's New in 1.0.19 (December 2026)
-* **One search for everything:** a search box in the top bar finds your songs, your playlists, and songs that aren't in Janix yet, straight from YouTube. Preview, add or download a new song without leaving the page. Paste a Spotify or YouTube link and it shows the best match. On the phone, Search has its own tab.
-* **Song page:** open any result to see the song with every YouTube version, closest to the Spotify length first. Pick one, play it, add it to a playlist or download it.
-* **Playlist menus:** right-click a playlist (or press and hold on a phone) to play, shuffle, queue, download, pin, rename, change the cover, copy or delete it.
-* **Your own order and folders:** drag playlists in the sidebar to reorder them, and group them in folders. A folder plays as one big shuffled mix.
-* **Playlist covers:** keep Spotify's cover, use a 2×2 mix of the first songs, pick a song's cover, or upload a picture.
-* **Sorting:** sort a playlist's songs by title, artist, album, date added, length or what needs review, without changing the playlist itself.
-* **Wider lyrics panel:** drag the panel's edge to make it wider. The lyrics keep their size and use the extra room to wrap less.
-* **Downloads list:** a download button in the top bar shows what's saving, waiting, failed or done today, with pause, cancel and retry.
-* **Jump back in:** the start page greets you and shows your recent playlists and recently played songs.
-* **Profile:** a name and photo, kept on your own device (no account, no email). They also show up in Wrapped.
-* **Artist pages:** click an artist's name to see all their songs in your library, plus more by them on YouTube.
-* **Mini player:** a small window that stays on top, with the cover, lyrics or the queue and all the controls (Chrome and Edge on Windows).
-* **Crossfade:** blend songs into each other, from 1 to 10 seconds, without crossfading songs from the same album.
-* **Library backup:** back up playlists, picks, Favorites, covers, settings and Wrapped plays to one file (weekly or monthly if you like), and restore it on another laptop.
-* **Fix lyrics:** pick other lyrics, paste your own and time them by tapping along, or turn lyrics off for a song.
-* **Undo:** removing a song shows an Undo button.
+### 🆕 What's New in 1.0.20 (December 2026)
+* **Your photo, your way:** a small camera button on your picture opens Change photo or Remove photo. Before a new photo is saved you can drag it and zoom in or out, so it sits right in the circle. Playlist covers you upload get the same square cropper.
+* **A default picture in Janix orange** when you have no photo, on your profile, in the top bar and in Wrapped.
+* **Play starts over:** the play buttons in search and on a song page start the song again from the top. The player bar's button still pauses.
+* **You can feel the clicks:** every button gives a tiny press when you click it, and the light/dark button spins the sun into a moon.
+* **Recently played** also shows songs you played from search that aren't in your library yet, tagged "Not in Janix yet". They don't count in Wrapped.
+* **The song that's playing stands out:** an orange edge, a soft tint and moving bars on its row, in playlists, Favorites, Downloaded and artist pages.
+* **Lyrics and Queue buttons** open the side panel and close it again, and stay lit while it's open. The lyrics' scrollbar is now thin and dark.
+* **Clear removed songs:** a Clear button in a playlist's Removed tab takes them off the list for good, and Spotify won't add them back.
+* **Reset all to Spotify's** in Song details puts the original title, artist and cover back; nothing changes until you press Save.
+* **Mini player:** the heart works for every song, a + button adds the song to any playlist right inside the window, and right-click gives a quick menu. It follows light/dark mode instantly, and its button closes it.
+* **Fixes:** no cover.jpg in the folder when Download cover is off, and a softer highlight in the search list in dark mode.
+
+### 🕘 1.0.19
+One search for everything, song pages, playlist menus, folders and your own order, playlist covers, sorting, a wider lyrics panel, a downloads list, Jump back in, a profile, artist pages, a mini player, crossfade, library backup, fixing lyrics, and Undo.
 
 ### 🕘 1.0.17
 Favorites, Add to any playlist, song menus, and selecting or dragging several songs at once.
@@ -32,6 +30,12 @@ Favorites, Add to any playlist, song menus, and selecting or dragging several so
 
 **Laptop (Windows)**
 
+![Your photo: the camera button's menu](screenshots/laptop-13-photo-menu.jpg)
+![Adjust your photo before it's saved](screenshots/laptop-14-adjust-your-photo.jpg)
+![The playing song's row, with the Lyrics button lit](screenshots/laptop-15-playing-row-and-lyrics.jpg)
+![Mini player: add the song to a playlist](screenshots/laptop-16-mini-player-add-to-playlist.jpg)
+![Recently played, including a song not in Janix yet](screenshots/laptop-17-recently-played.jpg)
+![Clear the removed songs](screenshots/laptop-18-clear-removed.jpg)
 ![Jump back in: your recent playlists and songs](screenshots/laptop-01-jump-back-in.jpg)
 ![One search for your songs, playlists and new songs from YouTube](screenshots/laptop-02-search-everything.jpg)
 ![Song page with every YouTube version](screenshots/laptop-03-song-page.jpg)
@@ -58,6 +62,10 @@ Favorites, Add to any playlist, song menus, and selecting or dragging several so
   <img src="screenshots/phone-06-downloads.jpg" width="23%" alt="Downloads">
   <img src="screenshots/phone-07-profile.jpg" width="23%" alt="Profile">
   <img src="screenshots/phone-08-artist-light-mode.jpg" width="23%" alt="Artist page, light mode">
+</p>
+<p>
+  <img src="screenshots/phone-09-photo-menu.jpg" width="23%" alt="Your photo menu">
+  <img src="screenshots/phone-10-playing-row.jpg" width="23%" alt="The playing song's row">
 </p>
 
 ### 🛠️ Tech Stack
